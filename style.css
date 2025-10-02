@@ -1,0 +1,20 @@
+body{
+            background-color: #000;
+        }
+        div{
+            width:20%;
+            height: 10px;
+            border-top:1px dashed green;
+            border-radius: 20px;
+            border-bottom: none;
+            border-right: 20px solid red;
+            border-left: 20px solid blue ;
+            margin-left: 120px;
+            margin-bottom: 10px;
+            margin-right: 30px;
+            animation: dna 4s linear infinite;
+            animation-delay: calc(var(--i) * 0.2s);
+        }
+        @keyframes dna{
+            100% {transform: rotateY(360deg);}
+        }
